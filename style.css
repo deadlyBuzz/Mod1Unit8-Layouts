@@ -5,9 +5,9 @@
 body{
     display: grid;
     grid-template-areas: 
-    "header"
-    "main"
-    "footer";
+    "header header"
+    "main main"
+    "footer footer";
 }
 
 header,
@@ -33,10 +33,8 @@ header nav {
 }
 
 main{
-    grid-area: main;
     display: grid;
-    grid-template-columns: 3fr 1fr;
-    gap: 1rem;
+    grid-template-columns: 3fr 1fr;    
 }
 
 footer{
