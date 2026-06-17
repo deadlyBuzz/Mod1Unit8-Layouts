@@ -24,15 +24,7 @@ header nav {
 }
 
 main{
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-}
-
-.content{
-    flex:3;
-}
-.sidebar{
-    flex:1
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 1rem;
 }
