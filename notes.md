@@ -17,3 +17,7 @@ You'll see the best results for align and justify when the flex:&lt;number&gt; i
 
 People try to write the CSS in the same order as the Page, so header nav and header are above main.
 Also, less specific to more, so header, then header nav.
+
+`grid-area: header` gives the css element the name 'header'
+This is then called in grid-template-areas.
+ 
