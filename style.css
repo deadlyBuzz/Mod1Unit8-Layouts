@@ -11,3 +11,15 @@ footer {
   padding: 1rem;
   margin: 0.5rem;
 }
+
+main{
+    display: flex;
+    flex-direction: row;
+}
+
+.content{
+    flex:3;
+}
+.sidebar{
+    flex:1
+}
